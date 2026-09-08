@@ -1,5 +1,5 @@
 @prefix : <http://www.semanticweb.org/danilo/ontologies/2026/scikg#> .
-@prefix scikg: <http://www.semanticweb.org/danilo/ontologies/2026/scikg#> .
+@prefix scikg: <https://w3id.org/scikg#> .
 @prefix owl: <http://www.w3.org/2002/07/owl#> .
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
@@ -7,7 +7,7 @@
 @prefix schema: <https://schema.org/> .
 @prefix mex: <http://mex.aksw.org/mex-algo#> .
 
-<http://www.semanticweb.org/danilo/ontologies/2026/scikg> rdf:type owl:Ontology ;
+<https://w3id.org/scikg#> rdf:type owl:Ontology ;
     rdfs:label "Scientific AI Knowledge Graph Ontology" ;
     rdfs:comment "Ontology for representing AI scientific literature, reified statements, and temporal observations." .
 
