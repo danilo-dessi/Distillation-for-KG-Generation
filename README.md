@@ -8,16 +8,16 @@ This repository contains the data pipelines, extraction scripts, and evaluation 
 
 ## 👥 Authors & Contact
 
-*   **Danilo Dessì** - *University of Sharjah* (Contact: [ddessi@sharjah.ac.ae](mailto:ddessi@sharjah.ac.ae))
+<!-- *   **Danilo Dessì** - *University of Sharjah* (Contact: [ddessi@sharjah.ac.ae](mailto:ddessi@sharjah.ac.ae))
 *   **Davide Buscaldi** - *Sorbonne Paris Nord University*
 *   **Rima Dessì** - *Higher Colleges of Technologies*
 *   **Francesco Osborne** - *The Open University & University of Milano Bicocca*
 *   **Diego Reforgiato Recupero** - *University of Cagliari*
-
+-->
 ## 📜 Citation
 
 If you use this code, data, or the associated models in your research, please cite our paper:
-
+<!--
 ```
 @article{dessi2026knowledge,
   title={Knowledge Distillation from Large Language Models for Scientific Knowledge Extraction},
@@ -26,6 +26,8 @@ If you use this code, data, or the associated models in your research, please ci
   year={2026}
 }
 ```
+-->
+Anonymous for perr-review
 ## 📂 Directories
 
 ### 💻 `src/`
