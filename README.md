@@ -27,7 +27,7 @@ If you use this code, data, or the associated models in your research, please ci
 }
 ```
 -->
-Anonymous for perr-review
+Anonymous for peer-review
 ## 📂 Directories
 
 ### 💻 `src/`
